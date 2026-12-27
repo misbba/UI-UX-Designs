@@ -19,7 +19,7 @@ This assignment focuses on developing a consistent colour system for user interf
 
 ## Design Preview
 
-![Color System Design Preview](colour system-preview.png)
+![Color System Design Preview](colour%20system-preview.png)
 ---
 
 *Part of my UI/UX Design Portfolio.*
