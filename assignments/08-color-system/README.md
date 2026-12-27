@@ -16,6 +16,10 @@ This assignment focuses on developing a consistent colour system for user interf
 ## Figma Design
 [View Color System Assignment](https://www.figma.com/design/agQpTl7guu9qNivggGMuDP/assignments?node-id=158-159&t=91GEUefCAYB5YEYd-1)
 
+
+## Design Preview
+
+![Color System Design Preview](colour system-preview.png)
 ---
 
 *Part of my UI/UX Design Portfolio.*
