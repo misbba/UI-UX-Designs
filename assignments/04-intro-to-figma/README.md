@@ -15,6 +15,9 @@ This assignment introduces Figma, a collaborative design tool used to create dig
 ## Figma Design
 [View Introduction to Figma Assignment](https://www.figma.com/design/agQpTl7guu9qNivggGMuDP/assignments?node-id=65-100&t=91GEUefCAYB5YEYd-1)
 
+## Design Preview
+
+![Intro to Figma Design Preview](figma-intro-preview.png)
 ---
 
 *Part of my UI/UX Design Portfolio.*
