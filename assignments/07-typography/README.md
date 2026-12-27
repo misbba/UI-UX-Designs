@@ -16,6 +16,9 @@ This assignment focuses on typography in UI design and its role in creating clea
 ## Figma Design
 [View Typography Assignment](https://www.figma.com/design/agQpTl7guu9qNivggGMuDP/assignments?node-id=146-95&t=Zcd0DA4vNI7UsShb-1)
 
+## Design Preview
+
+![Typography Design Preview](typography-preview.png)
 ---
 
 *Part of my UI/UX Design Portfolio.*
