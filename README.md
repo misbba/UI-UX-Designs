@@ -14,18 +14,18 @@ This portfolio documents my learning and practical experience in UI/UX design, c
 
 ## UI/UX Design Assignments
 
-| No. | Assignment | Description |
+| No. | Assignment | Preview |
 |---|---|---|
-| 01 | Sketching | Initial ideas and rough interface sketches |
-| 02 | User Flow | User journeys and navigation flow |
-| 03 | Sitemap | Website structure and information architecture |
-| 04 | Introduction to Figma | Exploring Figma tools and design fundamentals |
-| 05 | Low-Fidelity Design | Basic wireframes and layout structures |
-| 06 | Spacing & Grids | Layout alignment, spacing and grid systems |
-| 07 | Typography | Font selection and typographic hierarchy |
-| 08 | Color System | Colour palette and visual consistency |
-| 09 | High-Fidelity Design | Detailed interface designs |
-| 10 | Case Study | Complete design process and project presentation |
+| 01 | [Sketching](assignments/01-sketching/) | Design Preview |
+| 02 | [User Flow](assignments/02-user-flow/) | Design Preview |
+| 03 | [Sitemap](assignments/03-sitemap/) | Design Preview |
+| 04 | [Intro to Figma](assignments/04-intro-to-figma/) | Design Preview |
+| 05 | [Low Fidelity](assignments/05-low-fidelity/) | Design Preview |
+| 06 | [Spacing Grids](assignments/06-spacing-grids/) | Design Preview |
+| 07 | [Typography](assignments/07-typography/) | Design Preview |
+| 08 | [Color System](assignments/08-color-system/) | Design Preview |
+| 09 | [High Fidelity](assignments/09-high-fidelity/) | Design Preview |
+| 10 | [Case Study](assignments/10-case-study/) | Design Preview |
 
 ## Design Tool
 
