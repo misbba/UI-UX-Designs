@@ -16,6 +16,9 @@ This assignment focuses on transforming wireframes into detailed, visually refin
 ## Figma Design
 [View High-Fidelity Design Assignment](https://www.figma.com/design/agQpTl7guu9qNivggGMuDP/assignments?node-id=195-711&t=91GEUefCAYB5YEYd-1)
 
+## Design Preview
+
+![High Fidelity Design Preview](hifi-preview.png)
 ---
 
 *Part of my UI/UX Design Portfolio.*
