@@ -16,4 +16,11 @@ This assignment focuses on the initial stage of UI/UX design, where ideas are ex
 
 ---
 
+## Design Preview
+
+![Sketching Design Preview](assignment%201.png)
+
+---
+
 *Part of my UI/UX Design Portfolio.*
+
