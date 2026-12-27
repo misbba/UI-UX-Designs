@@ -16,6 +16,10 @@ This assignment focuses on understanding spacing and grid systems in UI design. 
 ## Figma Design
 [View Spacing & Grids Assignment](https://www.figma.com/design/agQpTl7guu9qNivggGMuDP/assignments?node-id=185-252&t=91GEUefCAYB5YEYd-1)
 
+
+## Design Preview
+
+![Spacing Grids Design Preview](spacing-grids-preview.png)
 ---
 
 *Part of my UI/UX Design Portfolio.*
