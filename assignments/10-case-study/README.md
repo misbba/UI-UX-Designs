@@ -16,6 +16,10 @@ This assignment presents a structured case study of a UI/UX design project, docu
 ## Figma Design
 [View Case Study Assignment](https://www.figma.com/design/agQpTl7guu9qNivggGMuDP/assignments?node-id=206-1704&t=91GEUefCAYB5YEYd-1)
 
+
+## Design Preview
+
+![Case Study Design Preview](Case-study-preview.png)
 ---
 
 *Part of my UI/UX Design Portfolio.*
